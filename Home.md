@@ -1,1 +1,4 @@
 Welcome to the FIS_2530_G5 wiki!
+[Modelo CANVAS - Proyecto fundamentos.pdf](https://github.com/user-attachments/files/21816676/Modelo.CANVAS.-.Proyecto.fundamentos.pdf)
+[BACKLOG.pdf](https://github.com/user-attachments/files/21816705/BACKLOG.pdf)
+[Presentacion]https://drive.google.com/file/d/1EOesJEURaHED7f9hQdfZnOrcwk3_V9Np/view?usp=sharing
